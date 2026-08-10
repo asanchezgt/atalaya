@@ -1,0 +1,20 @@
+{
+	"name": "atalaya",
+	"private": true,
+	"engines": {
+		"node": "22.x"
+	},
+	"packageManager": "pnpm@11.21.0",
+	"scripts": {
+		"build": "pnpm -r --if-present run build",
+		"typecheck": "pnpm -r --if-present run typecheck",
+		"lint": "biome check .",
+		"test": "pnpm -r --if-present run test",
+		"check": "pnpm run typecheck && pnpm run lint && pnpm run test"
+	},
+	"devDependencies": {
+		"@biomejs/biome": "^1.9.4",
+		"typescript": "^5.7.3",
+		"vitest": "^2.1.9"
+	}
+}

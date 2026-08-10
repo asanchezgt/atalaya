@@ -1,0 +1,7 @@
+packages:
+  - "apps/*"
+  - "packages/*"
+  - "packages/sources/*"
+allowBuilds:
+  '@biomejs/biome': true
+  esbuild: true
