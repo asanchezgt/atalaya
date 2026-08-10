@@ -10,10 +10,13 @@
 		"typecheck": "pnpm -r --if-present run typecheck",
 		"lint": "biome check .",
 		"test": "pnpm -r --if-present run test",
-		"check": "pnpm run typecheck && pnpm run lint && pnpm run test"
+		"check": "pnpm run typecheck && pnpm run lint && pnpm run test",
+		"db:generate": "pnpm --filter @atalaya/db run db:generate",
+		"db:migrate": "pnpm --filter @atalaya/db run db:migrate"
 	},
 	"devDependencies": {
 		"@biomejs/biome": "^1.9.4",
+		"@types/node": "^22.10.5",
 		"typescript": "^5.7.3",
 		"vitest": "^2.1.9"
 	}
